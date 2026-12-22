@@ -1,0 +1,15 @@
+E-COMMERCE CONVERSION RATE ANALYSIS
+=============================================
+
+1. Overall, 15.63% of website sessions resulted in a purchase.
+
+2. The highest conversion rate was recorded for New_Visitor visitors at 24.93%.
+
+3. Nov had the highest monthly conversion rate at 25.49%.
+
+4. Weekday sessions achieved a conversion rate of 17.45%.
+
+5. Sessions resulting in purchases had an average page value of 27.26, compared with 2.00 for sessions without purchases.
+
+6. The average bounce rate was 0.0051 for purchasing sessions and 0.0232 for non-purchasing sessions.
+
