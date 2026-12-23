@@ -212,3 +212,11 @@ GitHub: https://github.com/anaskhan002006-lab
 ---
 
 **Project 2 of 4 — CODTECH Data Analytics Internship**
+
+
+## Internship Details
+
+- **Organization:** CODTECH IT Solutions Pvt. Ltd.
+- **Internship Role:** Data Analytics Intern
+- **Intern ID:** CIS1288
+- **Project:** Project 2 of 4
